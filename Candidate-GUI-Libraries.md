@@ -49,7 +49,8 @@ Not considered for DeDop GUI because it is supported for Python 2.x only.
 
 ## Disadvantages
 
-* Only for Python 2.x
+* Only for Python 2.x. However, a wxPython clone, called Phoenix (http://wiki.wxpython.org/ProjectPhoenix) 
+  is under development and also targets Python 3.x.
 
 # Tkinter
 
