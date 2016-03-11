@@ -1,6 +1,6 @@
 The DeDop GUI shall enable users to easily operate the GPP and to analyse its input, breakpoint, and output data products.
 
-The GUI shall be dynamically extensible by plugins. Dynamically means: add extensions with modifying or recompiling the DeDop code base. Developers write extensions and create distributions. Users install the distributions and find the extensions in the DeDop GUI.
+The GUI shall be dynamically extensible by plugins. Dynamically means: adding extensions without modifying or recompiling the DeDop code base. Developers write extensions and create distributions. Users install the distributions and find the extensions in the DeDop GUI.
 
 The following extension points shall be taken into account (sorted by priority):
 * Data views;
