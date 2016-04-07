@@ -33,7 +33,8 @@ Then the last one would be plot the matrix _**look_power_samples_ku**_
 
 _mesh((abs(fftshift(fft(((look_i_samples_ku * i_scale_factor_ku)+ i*(look_q_samples_ku * q_scale_factor_ku)).',ns_dimension),1))).^2))_
 
-*L1B
+* L1B
+
 From the L1B we would have for each record the "i2q2_meas_ku_l1b_echo_sar_ku" variable with the following dimensions:
 - ns_dimension: 128 as default value
 
