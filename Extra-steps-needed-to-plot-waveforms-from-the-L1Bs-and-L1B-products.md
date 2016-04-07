@@ -29,7 +29,7 @@ The output of the fft function needs to output the look_fft_samples_ku properly 
 
 Just to have a guide, in Matlab we normally execute this line for each record so we perform all the steps at the same time:
 
-Then the last one would be plot the matrix _**look_power_samples_ku **_
+Then the last one would be plot the matrix _**look_power_samples_ku**_
 
 _mesh((abs(fftshift(fft(((look_i_samples_ku * i_scale_factor_ku)+ i*(look_q_samples_ku * q_scale_factor_ku)).',ns_dimension),1))).^2))_
 
@@ -40,4 +40,4 @@ From the L1B we would have for each record the "i2q2_meas_ku_l1b_echo_sar_ku" va
 1. The only thing we need to do here is scaling the waveforms
  _**i2q2_meas_scaled_ku_l1b_echo_sar_ku = i2q2_meas_ku_l1b_echo_sar_ku * waveform_scale_factor_l1b_echo_sar_ku**_
 
-Then the last one would be plot the vector _**i2q2_meas_scaled_ku_l1b_echo_sar_ku **_
+Then the last one would be plot the vector _**i2q2_meas_scaled_ku_l1b_echo_sar_ku**_
