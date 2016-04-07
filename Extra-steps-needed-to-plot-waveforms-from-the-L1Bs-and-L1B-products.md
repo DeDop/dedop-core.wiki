@@ -18,7 +18,7 @@ where "**i**" is the complex number (resulting from the square root of -1).
 
 3. An fft in the range domain, ns_dimension, need to be done for each of the rows of the complex matrix.
 
-_ **look_fft_samples_ku = fft(look_complex_samples_ku, ns_dimension)**_
+_**look_fft_samples_ku = fft(look_complex_samples_ku, ns_dimension)**_
 
 The same number of samples (ns_dimension) as the input variable can be set for the output variable of the fft function.  
 The output of the fft function needs to output the look_fft_samples_ku properly centered. In the matlab one we need to perform a shift of ns_dimension/2 samples. 
