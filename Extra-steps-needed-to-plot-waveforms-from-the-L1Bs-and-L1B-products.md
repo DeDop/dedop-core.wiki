@@ -17,6 +17,7 @@ _**look_q_scaled_samples_ku = look_q_samples_ku * q_scale_factor_ku**_
 where "**i**" is the complex number (resulting from the square root of -1).
 
 3. An fft in the range domain, ns_dimension, need to be done for each of the rows of the complex matrix.
+
 _ **look_fft_samples_ku = fft(look_complex_samples_ku, ns_dimension)**_
 
 The same number of samples (ns_dimension) as the input variable can be set for the output variable of the fft function.  
