@@ -43,7 +43,7 @@ When running `dedop config update`, here is what will happen:
 6. Remove the configuration entries based on the parameter name on the removed list.
 7. Replace the __metainf__ field of the existing configuration with the new one. 
 
-# Implementation and TODO - frontend
+# Implementation - frontend
 
 * On Configuration Names panel, the current version of configuration file will be displayed.
 * When the version is out of date, an icon will be displayed indicating that this requires an update. When clicked, `dedop config upgrade` is triggered.
