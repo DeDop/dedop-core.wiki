@@ -152,23 +152,15 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
       4
     ],
     "dependencies": [
-      {
-        "name": "N_looks_stack_cnf",
-        "relation": "is_true",
-        "value": "${value} > 4"
-      }
+         {"type": "enabled", "condition": "N_looks_stack_cnf > 4" },
+         {"type": "value_min", "expression": "N_looks_stack_cnf + 1" }
     ]
   },
   "zp_fact_range_cnf": {
     "data_type": "integer",
     "description": "Zero padding factor used during range compression",
     "unit": null,
-    "dependencies": [
-      {
-        "name": "flag_avoid_zeros_in_multilooking_cnf",
-        "relation": "is_null"
-      }
-    ]
+    "condition": "flag_avoid_zeros_in_multilooking_cnf == null"
   },
   "flag_antenna_weighting_cnf": {
     "data_type": "boolean",
