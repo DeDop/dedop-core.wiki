@@ -34,6 +34,7 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     "unit": "flag"
   },
   "flag_azimuth_windowing_method_cnf": {
+    "comment": "this is a parameter with value options",
     "data_type": "string",
     "description": "Flag the sets the azimuth windowing method: Disabled ('none'); Boxcar ('boxcar'); Hamming ('hamming'); Hanning ('hanning')",
     "unit": "flag",
@@ -45,6 +46,7 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     ]
   },
   "azimuth_window_width_cnf": {
+    "comment": "this is a parameter with value range",
     "data_type": "integer",
     "description": "Width of Azimuth window (minimum value: 32, maximum value: 64)",
     "unit": "count",
@@ -54,6 +56,7 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     ]
   },
   "N_looks_stack_cnf": {
+    "comment": "this is a parameter with a value dependency to other parameter",
     "data_type": "integer",
     "description": "Number of looks in 1 stack",
     "unit": null,
@@ -66,6 +69,7 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     ]
   },
   "flag_window_delay_alignment_method_cnf": {
+    "comment": "this is a parameter with an expression dependency to other parameter",
     "data_type": "integer",
     "description": "Flag to indicate the window delay alignment method: Surface dependent (0); Beam max integrated power (1); Satellite position above surface (2); Look angle 0 (3); Doppler angle 0 (4)",
     "unit": null,
@@ -75,19 +79,26 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     ],
     "dependencies": [
       {
-        "name": "azimuth_window_width_cnf",
+        "name": "N_looks_stack_cnf",
         "relation": "is_true",
-        "expression": "N_looks_stack_cnf > 4"
+        "value": "N_looks_stack_cnf > 4"
       }
     ]
   },
   "zp_fact_range_cnf": {
+    "comment": "this is a parameter with an existential dependency to other parameter",
     "data_type": "integer",
     "description": "Zero padding factor used during range compression",
     "unit": null,
-    "condition": "flag_avoid_zeros_in_multilooking_cnf == null"
+    "dependencies": [
+      {
+        "name": "flag_avoid_zeros_in_multilooking_cnf",
+        "relation": "is_null"
+      }
+    ]
   },
   "flag_antenna_weighting_cnf": {
+    "comment": "this is a parameter with multiple dependencies to other parameter(s)",
     "data_type": "boolean",
     "description": "Flag that activates the antenna weighting: Deactivated (false); Activated (true)",
     "unit": null,
