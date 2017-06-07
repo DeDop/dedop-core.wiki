@@ -6,28 +6,6 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
 
 ```json
 {
-  "__metainf__": {
-    "description": "DeDop Configuration File",
-    "version": 1,
-    "changelog": [
-      {
-        "version": 0,
-        "parameters": [],
-        "comment": "initial version"
-      },
-      {
-        "version": 1,
-        "parameters": [
-          [
-            "flag_azimuth_processing_method_cnf",
-            "*",
-            "integer codes changed to text enum"
-          ]
-        ],
-        "comment": "Update to azimuth processing method flag"
-      }
-    ]
-  },
   "flag_avoid_zeros_in_multilooking_cnf": {
     "data_type": "boolean",
     "description": "Flag that indicates if the samples set to zero in the beams will be avoided when averaging in multi-looking: No (false); Yes (true)",
@@ -114,5 +92,40 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
       }
     ]
   }
+}
+```
+
+# Sample Dedop CNF instance
+
+This is a sample CNF file based on the above CNF descriptor.
+
+```json
+{
+  "__metainf__": {
+    "version": 1,
+    "changelog": [
+      {
+        "version": 0,
+        "parameters": [],
+        "comment": "initial version"
+      },
+      {
+        "version": 1,
+        "parameters": [
+          [
+            "flag_azimuth_processing_method_cnf",
+            "*",
+            "integer codes changed to text enum"
+          ]
+        ],
+        "comment": "Update to azimuth processing method flag"
+      }
+    ]
+  },
+  "flag_avoid_zeros_in_multilooking_cnf": true,
+  "flag_azimuth_windowing_method_cnf": "hanning",
+  "azimuth_window_width_cnf": 48,
+  "N_looks_stack_cnf": 20,
+  "flag_window_delay_alignment_method_cnf": 2
 }
 ```
