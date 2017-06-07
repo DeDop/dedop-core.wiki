@@ -281,7 +281,7 @@ Here is how the enumeration is handled in the schema:
       }
     }
 ```
-In this case, the possible values for property **flag_azimuth_windowing_method_cnf** are __none__, __boxcar__, __hamming__, __hanning__.
+In this case, the possible values for property **flag_azimuth_windowing_method_cnf** are _none_, _boxcar_, _hamming_, _hanning_.
 
 # Implementation in dedop-studio
 
