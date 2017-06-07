@@ -291,4 +291,8 @@ Now that the data model is separated from the data itself, dedop-studio can alwa
 
 Can be done the same way as before. The instance file (or old configuration file) is validated against the new schema file. When there is a new property, this new property will be copied with the default value from the schema will be used as the value, or null if the default values is not present.  
 
+# Helpful links
 
+* [JSON Schema](http://json-schema.org/)
+* [Online validator](https://json-schema-validator.herokuapp.com/)
+* [Various examples](https://spacetelescope.github.io/understanding-json-schema/index.html)
