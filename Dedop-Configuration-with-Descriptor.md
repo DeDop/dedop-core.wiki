@@ -6,6 +6,28 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
 
 ```json
 {
+  "__metainf__": {
+    "description": "DeDop Configuration File",
+    "version": 1,
+    "changelog": [
+      {
+        "version": 0,
+        "parameters": [],
+        "comment": "initial version"
+      },
+      {
+        "version": 1,
+        "parameters": [
+          [
+            "flag_azimuth_processing_method_cnf",
+            "*",
+            "integer codes changed to text enum"
+          ]
+        ],
+        "comment": "Update to azimuth processing method flag"
+      }
+    ]
+  },
   "flag_avoid_zeros_in_multilooking_cnf": {
     "data_type": "boolean",
     "description": "Flag that indicates if the samples set to zero in the beams will be avoided when averaging in multi-looking: No (false); Yes (true)",
@@ -52,8 +74,11 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
       4
     ],
     "dependencies": [
-         {"type": "enabled", "condition": "N_looks_stack_cnf > 4" },
-         {"type": "value_min", "expression": "N_looks_stack_cnf + 1" }
+      {
+        "name": "azimuth_window_width_cnf",
+        "relation": "is_true",
+        "expression": "N_looks_stack_cnf > 4"
+      }
     ]
   },
   "zp_fact_range_cnf": {
