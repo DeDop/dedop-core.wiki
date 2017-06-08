@@ -68,7 +68,7 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     ]
   },
   "flag_window_delay_alignment_method_cnf": {
-    "comment": "this is a parameter with an expression dependency to other parameter",
+    "comment": "this is a parameter with an expression dependency to other parameter (not implemented right now)",
     "data_type": "integer",
     "description": "Flag to indicate the window delay alignment method: Surface dependent (0); Beam max integrated power (1); Satellite position above surface (2); Look angle 0 (3); Doppler angle 0 (4)",
     "unit": null,
@@ -85,7 +85,7 @@ The following snippet shows a sample CNF descriptor based on the current CNF fil
     ]
   },
   "zp_fact_range_cnf": {
-    "comment": "this is a parameter with an existential dependency to other parameter",
+    "comment": "this is a parameter with an existential dependency to other parameter (not implemented right now)",
     "data_type": "integer",
     "description": "Zero padding factor used during range compression",
     "unit": null,
