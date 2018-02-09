@@ -6,6 +6,7 @@ The purpose of this document is to standardize the testing procedure after each 
 ```bash
 <DeDop-core_installation_dir>/Scripts/dedop-shell.bat # Windows
 <DeDop-core_installation_dir>/bin/dedop-shell.cmd     # MacOS
+<DeDop-core_installation_dir>/bin/dedop-shell.sh      # Linux
 ```
 * Test DeDop Shell functionalities
   * `dedop -h`
