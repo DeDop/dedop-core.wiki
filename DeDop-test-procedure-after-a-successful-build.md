@@ -2,7 +2,12 @@ The purpose of this document is to standardize the testing procedure after each 
 
 ## Steps
 * install DeDop-core-1.x.x using the binary
-* Run DeDop Shell 
+* Run DeDop Shell
+```bash
+<DeDop-core_installation_dir>/Scripts/dedop-shell.bat # Windows
+<DeDop-core_installation_dir>/bin/dedop-shell.cmd     # MacOS
+```
+* Test DeDop Shell functionalities
   * `dedop -h`
   * `dedop input add <L1A_file>`
   * `dedop run`
