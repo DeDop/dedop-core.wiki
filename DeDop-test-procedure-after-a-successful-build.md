@@ -17,7 +17,6 @@ The purpose of this document is to standardize the testing procedure after each 
     * a new shell should open, which triggers a new Jupyter Notebook page in a browser
     * `Run All` in the Jupyter Notebook
   * `dedop config add new-config`
-  * `dedop config cur new-config`
   * `dedop run`
   * `dedop output compare -C default <L1B_file_new-config> <L1B_file_default>`
     * a new shell should open, which triggers a new Jupyter Notebook page in a browser
